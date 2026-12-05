@@ -23,3 +23,4 @@ An App needs an `appId` and a login client from Fluent before it can mount the w
 | [Experimental API](./experimental.md) | Names that may change or be removed in a minor release |
 | [API reference](./api.md) | Every export of the package |
 | [Upgrading from 0.5](./upgrading-0.5.md) | Migration from 0.5 to 0.6 |
+| [Move or recover funds from a Fluent ID](./recover-funds.md) | For app users: send funds on Fluent or recover funds sent on Ethereum |

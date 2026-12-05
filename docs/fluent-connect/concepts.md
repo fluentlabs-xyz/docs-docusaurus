@@ -14,6 +14,9 @@ words in bold are the glossary's; the API reference ([api.md](api.md)) uses the 
 App's own page. It is the primary identity the widget gives a person, and the address the
 widget's actions target.
 
+For app users who imported an exported key into another wallet or sent funds to their Fluent ID
+on Ethereum, see [Move or recover funds from a Fluent ID](./recover-funds.md).
+
 **External wallet.** A third-party wallet the person connects themselves. It signs for itself and
 holds its own balances, independently of any Fluent ID.
 
